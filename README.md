@@ -6,6 +6,7 @@ about me:
 - incoming machine learning engineering intern @ [qualcomm](https://www.qualcomm.com/)
 - computer vision researcher @ [weizmann institute of science](https://www.weizmann.ac.il/complex/feinerman/)
 - software engineering @ [waterloo defence](https://waterloodefence.ca/)
+- writing a blog with [festyve](https://github.com/Festyve)
 - interested in foundational machine learning, inference, and world models (the jepa kind)
 - assorted other interests and hobbies:
   - cooking and food, art deco, urban design, gymming, swimming
