@@ -13,7 +13,7 @@ about me:
 
 previously i've:
 
-- won the maximor sponsor track @ hackmit 2026 with [sherlock](https://github.com/Nityasav/hackmit), a multi-agent rag system
+- won the maximor sponsor track @ hackmit 2026 with [sherlock](https://github.com/Nityasav/hackmit)
 - won best use of elevenlabs @ jamhacks 10 with [bananamov](https://devpost.com/software/bananamov)
 
 feel free to reach out at:
