@@ -6,15 +6,15 @@ about me:
 - incoming machine learning engineering intern @ [qualcomm](https://www.qualcomm.com/)
 - interested in foundational machine learning, inference, and world models (the jepa kind)
 - assorted other interests and hobbies:
-  - cooking and food, art deco, urban design, gymming, swimming
+  - cooking and food, urban design, gymming, swimming
 
-currently i'm:
+currently:
 
 - computer vision researcher @ [weizmann institute of science](https://www.weizmann.ac.il/complex/feinerman/)
 - software engineering @ [waterloo defence](https://waterloodefence.ca/)
 - writing a blog with [festyve](https://github.com/Festyve)
 
-previously i've:
+previously:
 
 - won the maximor sponsor track @ hackmit 2026 with [sherlock](https://github.com/Nityasav/hackmit)
 - won best use of elevenlabs @ jamhacks 10 with [bananamov](https://devpost.com/software/bananamov)
