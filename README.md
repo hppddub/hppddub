@@ -5,7 +5,7 @@ about me:
 - studying computer science @ [uwaterloo](https://uwaterloo.ca)
 - incoming machine learning engineering intern @ [qualcomm](https://www.qualcomm.com/)
 - interested in foundational machine learning, inference, and world models (the jepa kind)
-- assorted other interests and hobbies:
+- offline interests and hobbies:
   - cooking and food, urban design, gymming, swimming
 
 currently:
