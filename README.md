@@ -21,4 +21,4 @@ previously:
 
 feel free to reach out at:
 
-[website](https://stanleyzhou.cv) - [linkedin](https://linkedin.com/in/zhou-stanley) - [x](https://x.com/StanleyZhou1999) - [email](stanleyzhou2008@gmail.com)
+[website](https://stanleyzhou.cv) - [linkedin](https://linkedin.com/in/zhou-stanley) - [x](https://x.com/StanleyZhou1999) - [email](mailto:stanleyzhou2008@gmail.com)
